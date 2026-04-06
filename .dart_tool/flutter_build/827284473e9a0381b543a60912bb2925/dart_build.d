@@ -1,0 +1,1 @@
+ C:\\MAD\\tradehub\\.dart_tool\\flutter_build\\827284473e9a0381b543a60912bb2925\\dart_build_result.json:  C:\\MAD\\tradehub\\.dart_tool\\package_config.json C:\\MAD\\tradehub\\pubspec.yaml C:\\src\\flutter\\bin\\cache\\dart-sdk\\version c:\\mad\\tradehub\\.dart_tool\\package_config.json
